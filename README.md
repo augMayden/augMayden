@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+About me - I'm August Mayden, a computational biologist currently working at Mississippi State University in the Biology Department under Dr. Jean-Francois Gout.
+           
+Current Focus: I'm currently working on my master's degree and its associated projects and thesis. 
+
+Interests - I'm highly interested in genomic studies on disease, particularly relating to neurodegenerative diseases such as Alzheimer's, and the development of bioinformatic tools for the processing, study, and analysis of relevant data collected from these diseases.
+
+If you'd like to reach me. I'm available at agm464@msstate.edu
+
 <!--
 **augMayden/augMayden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
